@@ -27,8 +27,8 @@ public class SetPresetWordArtStyle {
 		tb.getFont().setSize(44);
 
 		//Sets preset WordArt style to the text of the shape.
-		ArrayList<FontSetting> aList = tb.getCharacters();
-		FontSetting fntSetting = aList.get(0);
+		FontSetting[] aList = tb.getRichFormattings();
+		FontSetting fntSetting = aList[0];
 		
 		fntSetting.setWordArtStyle(PresetWordArtStyle.WORD_ART_STYLE_3);
 

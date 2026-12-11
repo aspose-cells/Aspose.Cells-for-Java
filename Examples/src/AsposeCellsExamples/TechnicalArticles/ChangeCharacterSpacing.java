@@ -20,8 +20,8 @@ public class ChangeCharacterSpacing {
 		Shape shape = wb.getWorksheets().get(0).getShapes().get(0);
 
 		// Access the first font setting object via GetCharacters() method
-		ArrayList<FontSetting> lst = shape.getCharacters();
-		FontSetting fs = lst.get(0);
+		FontSetting[] lst = shape.getRichFormattings();
+		FontSetting fs = lst[0];
 
 		// Set the character spacing to point 4
 		fs.getTextOptions().setSpacing(4);
